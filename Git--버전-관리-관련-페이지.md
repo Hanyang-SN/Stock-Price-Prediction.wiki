@@ -1,1 +1,1 @@
-https://mylko72.gitbooks.io/git/content/branch/branch_type.html
+[브랜치 규칙](https://mylko72.gitbooks.io/git/content/branch/branch_type.html)
